@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stalitltd.com/sitemap.xml
